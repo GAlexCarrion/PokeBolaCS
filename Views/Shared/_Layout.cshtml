@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Calidad de Software</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <style>
+        :root {
+            --brand-primary: #10b981; /* Verde Esmeralda (Calidad) */
+            --brand-dark: #0f172a;    /* Azul medianoche (Profesional) */
+            --brand-light: #f8fafc;
+            --brand-accent: #3b82f6;  /* Azul brillante */
+        }
+        
+        body { 
+            background-color: var(--brand-light); 
+            font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: #334155;
+        }
+
+        .navbar { 
+            background-color: var(--brand-dark) !important; 
+            padding: 1rem 0;
+            border-bottom: 3px solid var(--brand-primary);
+        }
+
+        .navbar-brand { 
+            font-size: 1.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-link { 
+            font-weight: 500;
+            margin: 0 5px;
+            transition: all 0.3s ease;
+            color: #94a3b8 !important;
+        }
+
+        .nav-link:hover { 
+            color: var(--brand-primary) !important;
+            transform: translateY(-2px);
+        }
+
+        .nav-link.active {
+            color: white !important;
+        }
+
+        .main-container {
+            min-height: 80vh;
+            padding-top: 2rem;
+        }
+
+        footer { 
+            background: white; 
+            padding: 30px 0; 
+            margin-top: 100px;
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark border-bottom mb-3">
+            <div class="container">
+                <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                    <i class="bi bi-shield-check text-primary"></i> <span class="text-white">CS</span><span style="color: var(--brand-primary)">PokeBola</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-end">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">
+                                <i class="bi bi-grid-1x2-fill me-1"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Pokemon" asp-action="Index">
+                                <i class="bi bi-box-seam me-1"></i> Encontrar Pokémon
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container main-container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="footer text-muted text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <p class="mb-0">&copy; 2026 - <strong>CS PokeBola</strong> - Sistema de Gestión de Calidad</p>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

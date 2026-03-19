@@ -1,0 +1,129 @@
+﻿/* Estilos modernizados para QualityPro */
+
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a {
+    color: #10b981; /* Usando el verde esmeralda para enlaces */
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #059669;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #10b981;
+    border-color: #10b981;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: #059669;
+    border-color: #059669;
+    transform: translateY(-1px);
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+    color: #fff;
+    background-color: #10b981;
+    border-color: #10b981;
+}
+
+.border-top {
+    border-top: 1px solid #e2e8f0;
+}
+.border-bottom {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.box-shadow {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+button.accept-policy {
+    font-size: 1rem;
+    line-height: inherit;
+    border-radius: 6px;
+}
+
+/* Ajuste del Footer para que no tape contenido */
+.footer {
+    position: relative; /* Cambiado de absolute para mejor flujo */
+    width: 100%;
+    line-height: 20px;
+    padding: 40px 0;
+    background-color: #ffffff;
+}/* Estilos modernizados para QualityPro */
+
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+}
+
+a {
+    color: #10b981; /* Usando el verde esmeralda para enlaces */
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #059669;
+}
+
+.btn-primary {
+    color: #fff;
+    background-color: #10b981;
+    border-color: #10b981;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: #059669;
+    border-color: #059669;
+    transform: translateY(-1px);
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+    color: #fff;
+    background-color: #10b981;
+    border-color: #10b981;
+}
+
+.border-top {
+    border-top: 1px solid #e2e8f0;
+}
+.border-bottom {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.box-shadow {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+button.accept-policy {
+    font-size: 1rem;
+    line-height: inherit;
+    border-radius: 6px;
+}
+
+/* Ajuste del Footer para que no tape contenido */
+.footer {
+    position: relative; /* Cambiado de absolute para mejor flujo */
+    width: 100%;
+    line-height: 20px;
+    padding: 40px 0;
+    background-color: #ffffff;
+}
