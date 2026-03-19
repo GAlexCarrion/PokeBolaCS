@@ -1,6 +1,4 @@
-¡Excelente trabajo con el README! Está muy bien estructurado y demuestra un nivel técnico alto. Para que el proyecto sea completamente tuyo y no quede rastro del repositorio de origen, vamos a ajustar los textos para que reflejen tu identidad y el nuevo enfoque de Calidad de Software.
 
-Aquí tienes la versión corregida y profesionalizada. Copia y pega esto en tu archivo README.md:
 
 🛡️ QualityAsset Manager (CSPokeBola) - Sistema de Auditoría
 Bienvenido a QualityAsset Manager, una plataforma de software desarrollada bajo estándares de Calidad de Software (QA). El sistema utiliza ASP.NET Core MVC para el monitoreo, catalogación y auditoría técnica de activos biometrizados, integrando datos en tiempo real mediante el consumo de servicios externos (PokéAPI).
@@ -34,20 +32,9 @@ Integración: HttpClient asíncrono + Serialización JSON avanzada.
 
 Estándar de Calidad: Validación de nulabilidad y tipado fuerte.
 
-📦 Instalación y Despliegue Local
-Clonar el repositorio oficial: ```bash
-git clone https://github.com/GAlexCarrion/CSPOKEbola.git
 
-Restaurar dependencias:
 
-Bash
-dotnet restore
-Ejecutar el monitor:
 
-Bash
-dotnet run
-👨‍💻 Autoría y Créditos
-Desarrollador: Gilmar Alexander Carrión Castillo
 
 Institución: Instituto Tecnológico Universitario Quito Metropolitano (ITSQMET)
 
